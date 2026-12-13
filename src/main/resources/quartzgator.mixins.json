@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "package": "de.quartzgator.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["ItemInHandMixin", "ItemStackRenderStateMixin", "ItemEntityRendererMixin", "ItemEntityStateMixin",
+             "ScreenEffectMixin", "LocalPlayerMixin", "ContainerScreenMixin", "ClockMixin", "WeatherRenderMixin", "WeatherTickMixin", "TotemEventMixin", "FlatDropMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

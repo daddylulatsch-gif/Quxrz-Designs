@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "quartzgator",
+  "version": "${version}",
+  "name": "QuartzGator",
+  "description": "Rein kosmetische Client-Mod: Item-Groessen, Totem-Groesse, Item Lock.",
+  "environment": "client",
+  "entrypoints": { "client": ["de.quartzgator.QuartzGator"] },
+  "mixins": ["quartzgator.mixins.json"],
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.2", "java": ">=25", "fabric-api": "*" }
+}
